@@ -17,7 +17,7 @@ def courier():
     }
 
     response = requests.post(
-        f"{BASE_URL}/api/v1/couriers",
+        f"{BASE_URL}/api/v1/courier",
         json=courier_data,
         timeout=10
     )
@@ -32,6 +32,6 @@ def courier():
     }
 
     requests.delete(
-        f"{BASE_URL}/api/v1/couriers/{courier_id}",
+        f"{BASE_URL}/api/v1/courier/{courier_id}",
         timeout=10
     )
