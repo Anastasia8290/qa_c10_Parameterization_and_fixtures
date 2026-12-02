@@ -35,7 +35,6 @@ def courier():
         f"{BASE_URL}/api/v1/couriers/{courier_id}",
         timeout=10
     )
-=======
 import pytest
 import requests
 import os
